@@ -1,6 +1,6 @@
-# Ace Combat 3 Remix: Development build
+# AC3 Remix: Development build
 
-This is a development build of the PC port of **Ace Combat 3: Electrosphere**.
+This is a development build of the PC port of **AC3**.
 The project is still a work in progress. Please report any issues you come
 across on [GitHub Issues](https://github.com/i5han/ac3-remix/issues).
 
@@ -12,7 +12,7 @@ across on [GitHub Issues](https://github.com/i5han/ac3-remix/issues).
    [github.com/i5han/ac3-remix/releases](https://github.com/i5han/ac3-remix/releases)
    and extract it.
 
-2. **Add the disc.** Copy the *Ace Combat 3: Electrosphere US Version* (SLUS-00972) or Japan Rev 1 Version (SLPS-02020) 
+2. **Add the disc.** Copy the *AC3 US Version* (SLUS-00972) or Japan Rev 1 Version (SLPS-02020) 
    `.bin` and `.cue` files into the root folder, next to `ac3r.exe`. Latest Nemo patched discs are also supported. 
    The pre-patch disc images should match the Redump MD5:
 
